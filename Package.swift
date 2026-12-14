@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "PangleAdapter", targets: ["PangleAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/bytedance/AdsGlobalPackage", exact: "8.5.0-release.5"),
+    .package(url: "https://github.com/bytedance/AdsGlobalPackage", exact: "8.5.0-release.6"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.2.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "PangleAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/pangle-adapter/5.44.0/ISPangleAdapter5.44.0.zip",
-      checksum: "38a726bcb667d32e2d166fd46b0cb9211612b426e9c3699ae5ddac9aec00ba38"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/pangle-adapter/5.45.0/ISPangleAdapter5.45.0.zip",
+      checksum: "909f71d5763e50731db1f493e7a495fc5fd92a2638735469d412e58538466d3a"
     )
   ]
 )
